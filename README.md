@@ -2,7 +2,7 @@
 
 # mayenk
 
-**B.Tech CSE (AI) student · building with AI, exploring new tech, and breaking things along the way**
+**CS (AI) undergrad · building LLM systems, multi-agent workflows, and practical AI tooling**
 
 India · Nepal
 
@@ -14,23 +14,22 @@ India · Nepal
 
 ## About
 
-I’m a Computer Science student graduating in **2027**, focused on **Generative AI, LLMs, RAG, and agentic systems**.
+I'm a B.Tech CSE (AI) student graduating in **2027**, focused on **LLMs, RAG pipelines, multi-agent systems, and local inference tooling**.
 
-I like understanding how things work, experimenting with new technology, and turning ideas into working systems — especially when AI is involved.
-
-Currently exploring how modern AI systems can move beyond simple chat interfaces into tools that can **reason, retrieve, use context, and take action**.
+I prefer building systems end to end — from retrieval and structured agent handoffs to clean backends and interfaces. Currently working toward context-aware reasoning and local inference orchestration.
 
 ---
 
-## Currently Building
+## Featured Projects
 
-Exploring and building around:
-
-* LLM-powered applications
-* Retrieval-augmented systems
-* AI agents and tool use
-* Multimodal AI
-* Local and practical AI workflows
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **[Law_LLM](https://github.com/MayenkJoshi37/Law_LLM)** | Source-grounded legal research workspace with BYOK streaming and inline citations | Next.js, TypeScript, LangGraph, LangChain |
+| **[multi-agent-srs-analyzer](https://github.com/MayenkJoshi37/multi-agent-srs-analyzer)** | Four-agent CrewAI pipeline that turns raw SRS docs into validated engineering reports and PDFs | Python, CrewAI, Streamlit, Ollama / Groq |
+| **[Metamorphosis_BajajxHackRX](https://github.com/MayenkJoshi37/Metamorphosis_BajajxHackRX)** | FastAPI document Q&A service with token-aware chunking, Pinecone retrieval, and Gemini JSON synthesis | Python, FastAPI, Pinecone, Gemini |
+| **[Elixire](https://github.com/MayenkJoshi37/Elixire)** | Multilingual RAG assistant for pharmacy workflows with auto language detection and ChromaDB retrieval | Python, Flask, ChromaDB, Groq, Gemini |
+| **[Cloud-Workspace](https://github.com/MayenkJoshi37/Cloud-Workspace)** | Flask control plane for Docker Compose environments, remote runner dispatch, and cloud cost estimation | Python, Flask, SQLAlchemy, Docker Compose |
+| **[Music-Generator](https://github.com/MayenkJoshi37/Music-Generator)** | LSTM MIDI sequence generator with top-k/top-p sampling, Flask API, and Streamlit UI | Python, TensorFlow, Keras, music21 |
 
 ---
 
@@ -38,29 +37,22 @@ Exploring and building around:
 
 ### AI / ML
 
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square\&logo=python\&logoColor=3776AB)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-111111?style=flat-square\&logo=tensorflow\&logoColor=FF6F00)
-![LangChain](https://img.shields.io/badge/LangChain-111111?style=flat-square\&logo=langchain\&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-111111?style=flat-square&logo=tensorflow&logoColor=FF6F00)
+![LangChain](https://img.shields.io/badge/LangChain-111111?style=flat-square&logo=langchain&logoColor=FFFFFF)
+![LangGraph](https://img.shields.io/badge/LangGraph-111111?style=flat-square)
+![CrewAI](https://img.shields.io/badge/CrewAI-111111?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-111111?style=flat-square)
-![Fine Tuning](https://img.shields.io/badge/Fine--Tuning-111111?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-111111?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square)
-![Multimodal AI](https://img.shields.io/badge/Multimodal%20AI-111111?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=FFFFFF)
 
-### Engineering
+### Web & Infra
 
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square\&logo=git\&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square\&logo=github\&logoColor=FFFFFF)
-![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square\&logo=docker\&logoColor=2496ED)
-![uv](https://img.shields.io/badge/uv-111111?style=flat-square)
-![Conda](https://img.shields.io/badge/Conda-111111?style=flat-square\&logo=anaconda\&logoColor=44A833)
-![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat-square\&logo=fastapi\&logoColor=009688)
-
----
-
-## What I’m Interested In
-
-Generative AI · LLM systems · Retrieval · Agents · Multimodal AI · AI engineering
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=009688)
+![Flask](https://img.shields.io/badge/Flask-111111?style=flat-square&logo=flask&logoColor=FFFFFF)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032)
 
 ---
 
@@ -84,18 +76,11 @@ Generative AI · LLM systems · Retrieval · Agents · Multimodal AI · AI engin
 
 </div>
 
-
 ---
-
-## Connect
 
 <div align="center">
 
 [LinkedIn](https://www.linkedin.com/in/mayenk-joshi) · [Email](mailto:mayenkjoshi37@gmail.com)
-
-</div>
-
-<div align="center">
 
 <sub>Building, experimenting, and learning in public.</sub>
 
