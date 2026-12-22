@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="torpid — CS (AI) undergrad building LLM systems, multi-agent workflows, and local inference tooling">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#57606a" opacity="0.14"/>
+    </pattern>
+  </defs>
+  <rect width="880" height="180" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <rect width="880" height="180" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="58" width="3" height="74" rx="1.5" fill="#1f2328" opacity="0.85"/>
+
+  <text x="64" y="102" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="600" letter-spacing="-1.6" fill="#1f2328">torpid</text>
+
+  <text x="66" y="129" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.3" fill="#57606a">CS (AI) &apos;27  ·  LLM systems, multi-agent workflows &amp; local inference</text>
+
+  <text x="836" y="81" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#6e7781">INDIA · NEPAL</text>
+  <line x1="744" y1="93" x2="836" y2="93" stroke="#d0d7de" stroke-width="1"/>
+  <text x="836" y="111" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#57606a">@MayenkJoshi37</text>
+</svg>
