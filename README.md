@@ -27,14 +27,14 @@ B.Tech CSE (AI) student graduating in **2027**. I build practical AI systems end
 
 ### Selected Work
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Law_LLM](https://github.com/MayenkJoshi37/Law_LLM)** | Source-grounded legal research workspace with BYOK streaming and inline citations | `Next.js` `TypeScript` `LangGraph` |
-| **[multi-agent-srs-analyzer](https://github.com/MayenkJoshi37/multi-agent-srs-analyzer)** | Four-agent CrewAI pipeline turning SRS docs into validated reports, diagrams, and PDFs | `Python` `CrewAI` `Ollama / Groq` |
-| **[Metamorphosis_BajajxHackRX](https://github.com/MayenkJoshi37/Metamorphosis_BajajxHackRX)** | Modular FastAPI document Q&A service with batched Pinecone upserts and concurrent QA | `FastAPI` `Pinecone` `Gemini` |
-| **[Elixire](https://github.com/MayenkJoshi37/Elixire)** | Multilingual RAG assistant for pharmacy workflows with auto language detection | `Flask` `ChromaDB` `Groq` |
-| **[Cloud-Workspace](https://github.com/MayenkJoshi37/Cloud-Workspace)** | Flask control plane for Docker Compose environments and multi-cloud cost estimates | `Flask` `SQLAlchemy` `Docker` |
-| **[Music-Generator](https://github.com/MayenkJoshi37/Music-Generator)** | LSTM MIDI sequence generator with sampling controls, Flask API, and Streamlit UI | `TensorFlow` `Keras` `music21` |
+| Project | Overview |
+| :--- | :--- |
+| **[Law_LLM](https://github.com/MayenkJoshi37/Law_LLM)** | Source-grounded legal research workspace with BYOK streaming and inline citations.<br /><sub>`Next.js` `TypeScript` `LangGraph`</sub> |
+| **[multi-agent-srs-analyzer](https://github.com/MayenkJoshi37/multi-agent-srs-analyzer)** | Four-agent CrewAI pipeline turning SRS docs into validated reports, diagrams, and PDFs.<br /><sub>`Python` `CrewAI` `Ollama` `Groq`</sub> |
+| **[Metamorphosis_BajajxHackRX](https://github.com/MayenkJoshi37/Metamorphosis_BajajxHackRX)** | Modular FastAPI document Q&A service with batched Pinecone upserts and concurrent QA.<br /><sub>`FastAPI` `Pinecone` `Gemini`</sub> |
+| **[Elixire](https://github.com/MayenkJoshi37/Elixire)** | Multilingual RAG assistant for pharmacy workflows with auto language detection.<br /><sub>`Flask` `ChromaDB` `Groq`</sub> |
+| **[Cloud-Workspace](https://github.com/MayenkJoshi37/Cloud-Workspace)** | Flask control plane for Docker Compose environments and multi-cloud cost estimates.<br /><sub>`Flask` `SQLAlchemy` `Docker`</sub> |
+| **[Music-Generator](https://github.com/MayenkJoshi37/Music-Generator)** | LSTM MIDI sequence generator with sampling controls, Flask API, and Streamlit UI.<br /><sub>`TensorFlow` `Keras` `music21`</sub> |
 
 <details>
 <summary>More public repos</summary>
@@ -63,9 +63,9 @@ B.Tech CSE (AI) student graduating in **2027**. I build practical AI systems end
 
 <a href="https://github.com/MayenkJoshi37">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MayenkJoshi37&show_icons=true&hide_border=true&count_private=true&rank_icon=github&theme=transparent&title_color=e6edf3&text_color=8b949e&icon_color=8b949e" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=MayenkJoshi37&show_icons=true&hide_border=true&count_private=true&rank_icon=github&theme=transparent&title_color=1f2328&text_color=57606a&icon_color=57606a" />
-    <img height="155" src="https://github-readme-stats.vercel.app/api?username=MayenkJoshi37&show_icons=true&hide_border=true&count_private=true&rank_icon=github&theme=transparent&title_color=7d8590&text_color=8b949e&icon_color=8b949e" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MayenkJoshi37&custom_title=GitHub%20Stats&show_icons=true&hide_border=true&count_private=true&rank_icon=github&theme=transparent&title_color=e6edf3&text_color=8b949e&icon_color=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=MayenkJoshi37&custom_title=GitHub%20Stats&show_icons=true&hide_border=true&count_private=true&rank_icon=github&theme=transparent&title_color=1f2328&text_color=57606a&icon_color=57606a" />
+    <img height="155" src="https://github-readme-stats.vercel.app/api?username=MayenkJoshi37&custom_title=GitHub%20Stats&show_icons=true&hide_border=true&count_private=true&rank_icon=github&theme=transparent&title_color=7d8590&text_color=8b949e&icon_color=8b949e" alt="GitHub stats" />
   </picture>
 </a>
 <a href="https://github.com/MayenkJoshi37">
