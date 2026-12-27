@@ -18,6 +18,7 @@ CS (AI) student graduating in 2027. Mostly interested in local LLMs, RAG, and ag
 
 ### Projects
 
+- **[Janus](https://github.com/MayenkJoshi37/Janus)** — Local-first memory & context layer that only wakes an LLM when something changes &nbsp;<sub>`Python` `SQLite` `MCP`</sub>
 - **[Law_LLM](https://github.com/MayenkJoshi37/Law_LLM)** — Legal Q&A app with citations &nbsp;<sub>`Next.js` `LangGraph`</sub>
 - **[multi-agent-srs-analyzer](https://github.com/MayenkJoshi37/multi-agent-srs-analyzer)** — Turns SRS docs into reports & diagrams &nbsp;<sub>`Python` `CrewAI`</sub>
 - **[Metamorphosis_BajajxHackRX](https://github.com/MayenkJoshi37/Metamorphosis_BajajxHackRX)** — Document Q&A API built for a hackathon &nbsp;<sub>`FastAPI` `Pinecone`</sub>
